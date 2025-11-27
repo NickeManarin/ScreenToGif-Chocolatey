@@ -2,13 +2,14 @@ $tools = Split-Path $MyInvocation.MyCommand.Definition
 $content = Join-Path (Split-Path $tools) 'content'
 $shortcut = Join-Path ([System.Environment]::GetFolderPath('CommonPrograms')) 'ScreenToGif.lnk'
 $exe = Join-Path $content 'ScreenToGif.exe'
+$version = '2.42.1'
 
 Install-ChocolateyZipPackage `
     -PackageName 'screentogif' `
-    -Url 'https://github.com/NickeManarin/ScreenToGif/releases/download/2.41/ScreenToGif.2.41.Portable.x86.zip' `
-    -Url64bit  'https://github.com/NickeManarin/ScreenToGif/releases/download/2.41/ScreenToGif.2.41.Portable.x64.zip' `
-    -Checksum '8A2520512CB2B7917BDD05EBA5FD70D223525F016DDE9766EB886EC6B7AD35CA' `
-    -Checksum64 '33081F0565D7DD5C4A6D0BF47FB8B8F76B06EFD26B6564F0B6FEFA837BF81C05' `
+    -Url "https://github.com/NickeManarin/ScreenToGif/releases/download/${version}/ScreenToGif.${version}.Portable.x86.zip" `
+    -Url64bit "https://github.com/NickeManarin/ScreenToGif/releases/download/${version}/ScreenToGif.${version}.Portable.x64.zip" `
+    -Checksum '921D17F71D1BA1102ABC372EFEBD21359307401EBDB47046A701A3B20DA755B2' `
+    -Checksum64 'C6AECCCC3E979CD2DB6B5548969B46BA4CCABFB0F367DE213F0C49A606A640C3' `
     -ChecksumType 'SHA256' `
     -ChecksumType64 'SHA256' `
     -UnzipLocation $content
