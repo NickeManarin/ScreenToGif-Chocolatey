@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 
 $softwareName = 'ScreenToGif'
-$version = '2.41'
+$version = '2.42.1'
 
 if ($version -eq (Get-UninstallRegistryKey "$softwareName").DisplayVersion) {
   Write-Host "ScreenToGif $version is already installed."
@@ -22,9 +22,9 @@ $packageArgs = @{
 
   softwareName   = "$softwareName"
 
-  checksum       = '9DAE1E073AC89ED80943D9CC853163DC26B76492A884850D00B071ACE05D143B'
+  checksum       = '65EBF3EB49C69FF86E959683E494C2C54EAD935B4384796CAE55A4BF6527B9E9'
   checksumType   = 'sha256'
-  checksum64     = 'F8B6B568314DD7E739501F8A11E9D6A0A7B7259110B8055E9C3E17BF5A1AAF81'
+  checksum64     = 'FA797B79E6981D607E5E6E2301A66A9871734357C9F5BFAD00391531981D2340'
   checksumType64 = 'sha256'
 
   silentArgs     = '/qn'
