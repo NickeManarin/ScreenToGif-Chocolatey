@@ -5,10 +5,10 @@ $exe = Join-Path $content 'ScreenToGif.exe'
 
 Install-ChocolateyZipPackage `
     -PackageName 'screentogif' `
-    -Url 'https://github.com/NickeManarin/ScreenToGif/releases/download/2.41/ScreenToGif.2.41.Portable.x86.zip' `
-    -Url64bit  'https://github.com/NickeManarin/ScreenToGif/releases/download/2.41/ScreenToGif.2.41.Portable.x64.zip' `
-    -Checksum '8A2520512CB2B7917BDD05EBA5FD70D223525F016DDE9766EB886EC6B7AD35CA' `
-    -Checksum64 '33081F0565D7DD5C4A6D0BF47FB8B8F76B06EFD26B6564F0B6FEFA837BF81C05' `
+    -Url 'https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Portable.x86.zip' `
+    -Url64bit  'https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Portable.x64.zip' `
+    -Checksum 'BB77F8B3EAEA1277A6C4CAFC06B75C8C9F2CBDCE1324DEDE0B8AFF8E94F0FF9B' `
+    -Checksum64 '4681FA7C0B6DF37C63D663E79B9A83C7661DA02EA977D8C63E84B75D42E3B06D' `
     -ChecksumType 'SHA256' `
     -ChecksumType64 'SHA256' `
     -UnzipLocation $content
